@@ -2,7 +2,7 @@
 preview = ["pixi-build"]
 channels = [
     "https://prefix.dev/pixi-build-backends",
-    "https://prefix.dev/robostack-noetic",  # or robostack-humble, robostack-noetic, etc.
+    "https://prefix.dev/robostack-kilted",  # or robostack-humble, robostack-noetic, etc.
     "https://prefix.dev/conda-forge"
 ]
 platforms = ["linux-64", "osx-arm64"]
@@ -10,5 +10,5 @@ platforms = ["linux-64", "osx-arm64"]
 [package.build]
 backend = { name = "pixi-build-ros", version = "*" }
 
-# [package.build.config]
-# distro = "kilted"  # or "humble", "noetic", etc.
+[package.build.config]
+distro = "kilted"  # or "humble", "noetic", etc.
